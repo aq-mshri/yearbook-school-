@@ -1,24 +1,24 @@
 /* الكتاب السنوي — أرشيف المدارس
-   لوحة هادئة مريحة للعين: خلفية رمادية فاتحة مائلة للأخضر، وحبر رمادي مزرق، ولمسات خضراء وطينية خافتة. */
+   لوحة هادئة مريحة للعين: خلفية سماوية رمادية فاتحة، وبطاقات بيضاء، وأزرق فولاذي، ولمسات نحاسية ومريمية خافتة. */
 
 :root {
-  --paper: #f4f6f3;
-  --paper-2: #e9eee9;
-  --card: #fcfdfb;
-  --ink: #2b3430;
-  --ink-soft: #55625b;
-  --ink-faint: #7a8780;
-  --line: #d9e0da;
-  --line-strong: #b9c6bc;
-  --green: #35594d;
-  --green-2: #42695b;
-  --clay: #a96a4f;
-  --clay-dark: #8d5740;
-  --gold: #a68a55;
+  --paper: #edf2f4;
+  --paper-2: #e0e9ec;
+  --card: #ffffff;
+  --ink: #24313a;
+  --ink-soft: #4f606b;
+  --ink-faint: #72828c;
+  --line: #cfdce2;
+  --line-strong: #a9bfc9;
+  --green: #315d73;
+  --green-2: #3d6d84;
+  --clay: #b07a55;
+  --clay-dark: #966446;
+  --gold: #a8915f;
   --danger: #a52a21;
   --radius: 14px;
-  --shadow: 0 1px 2px rgba(43, 52, 48, .05), 0 10px 30px -18px rgba(43, 52, 48, .28);
-  --shadow-lg: 0 24px 60px -24px rgba(43, 52, 48, .34);
+  --shadow: 0 1px 2px rgba(36, 49, 58, .05), 0 10px 30px -18px rgba(36, 49, 58, .26);
+  --shadow-lg: 0 24px 60px -24px rgba(36, 49, 58, .32);
   --font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
   --font-display: "Amiri", "IBM Plex Sans Arabic", serif;
 }
@@ -32,14 +32,14 @@ body {
   font-family: var(--font);
   color: var(--ink);
   background:
-    radial-gradient(1100px 500px at 85% -120px, rgba(166, 138, 85, .08), transparent 60%),
-    radial-gradient(900px 480px at -10% 0, rgba(53, 89, 77, .07), transparent 55%),
+    radial-gradient(1100px 500px at 85% -120px, rgba(168, 145, 95, .09), transparent 60%),
+    radial-gradient(900px 480px at -10% 0, rgba(49, 93, 115, .09), transparent 55%),
     var(--paper);
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
 
-::selection { background: #dbe7dc; }
+::selection { background: #d3e2e9; }
 
 a { color: var(--green-2); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -62,7 +62,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* ---------- الشريط العلوي ---------- */
 .topbar {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(244, 246, 243, .9);
+  background: rgba(237, 242, 244, .92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -75,7 +75,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .brand-mark {
   display: grid; place-items: center;
   width: 44px; height: 44px; border-radius: 11px;
-  background: var(--green); color: #eef3ee;
+  background: var(--green); color: #eef5f8;
   box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
 }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
@@ -99,7 +99,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   white-space: nowrap;
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--green); color: #f4f7f4; }
+.btn-primary { background: var(--green); color: #f3f8fa; }
 .btn-primary:hover { background: var(--green-2); }
 .btn-clay { background: var(--clay); color: #fdf8f4; }
 .btn-clay:hover { background: var(--clay-dark); }
@@ -141,7 +141,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- شريط وضع المالك ---------- */
 .owner-banner {
-  background: #f3f0e4; border-bottom: 1px solid #ddd6bd; color: #5f5638;
+  background: #f2eee2; border-bottom: 1px solid #ddd2b8; color: #5f5638;
 }
 .owner-banner-inner {
   display: flex; align-items: center; gap: 1.2rem; padding-block: .7rem;
@@ -149,7 +149,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .owner-banner p { margin: 0; font-size: .88rem; line-height: 1.7; flex: 1; }
 .owner-banner code {
   direction: ltr; unicode-bidi: embed;
-  background: rgba(255,255,255,.65); border: 1px solid #ddd6bd;
+  background: rgba(255,255,255,.65); border: 1px solid #ddd2b8;
   border-radius: 6px; padding: 0 .4rem; font-size: .85em;
 }
 .owner-banner .btn { flex-shrink: 0; }
@@ -219,7 +219,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .field textarea { resize: vertical; min-height: 84px; line-height: 1.7; }
 .field input:focus, .field select:focus, .field textarea:focus {
-  outline: 2px solid rgba(169, 106, 79, .4); outline-offset: 0; border-color: var(--clay);
+  outline: 2px solid rgba(176, 122, 85, .42); outline-offset: 0; border-color: var(--clay);
 }
 .field .hint { font-size: .76rem; color: var(--ink-faint); }
 .search-box { position: relative; }
@@ -255,12 +255,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .cover-initial {
   position: absolute; inset-inline-start: 1.2rem; bottom: .4rem;
   font-family: var(--font-display); font-weight: 700;
-  font-size: 5.2rem; line-height: 1; color: rgba(244, 247, 244, .94);
+  font-size: 5.2rem; line-height: 1; color: rgba(243, 248, 250, .95);
   text-shadow: 0 3px 18px rgba(0,0,0,.35);
 }
 .cover-year {
   position: absolute; inset-inline-end: 1rem; top: .9rem;
-  background: rgba(43, 52, 48, .52); color: #f4f7f4;
+  background: rgba(36, 49, 58, .52); color: #f3f8fa;
   font-size: .8rem; font-weight: 600;
   padding: .15rem .65rem; border-radius: 999px;
   backdrop-filter: blur(4px);
@@ -295,7 +295,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .card-foot {
   display: flex; align-items: center; gap: .5rem;
   padding: .8rem 1.25rem; border-top: 1px solid var(--line);
-  background: rgba(233, 238, 233, .55);
+  background: rgba(224, 233, 236, .55);
 }
 .card-foot .spacer { flex: 1; }
 .text-btn {
@@ -310,7 +310,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .empty {
   text-align: center; padding: 3.4rem 1.5rem;
   border: 1.5px dashed var(--line-strong); border-radius: 18px;
-  background: rgba(252, 253, 251, .65);
+  background: rgba(255, 255, 255, .68);
 }
 .empty .empty-mark {
   font-family: var(--font-display); font-size: 3rem; color: var(--gold); line-height: 1;
@@ -343,7 +343,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .school-hero .motto {
   font-family: var(--font-display); font-style: italic; font-size: 1.25rem;
-  color: #eef3ee; margin: 0 0 1.2rem;
+  color: #eef5f8; margin: 0 0 1.2rem;
 }
 .hero-meta { display: flex; flex-wrap: wrap; gap: .5rem; }
 .hero-meta .chip {
@@ -482,7 +482,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   direction: ltr; unicode-bidi: embed;
 }
 .notice {
-  border: 1px solid #ddd6bd; background: #fbf3da;
+  border: 1px solid #ddd2b8; background: #fbf3da;
   border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1.4rem 0;
 }
 .notice strong { color: #6d5210; }
